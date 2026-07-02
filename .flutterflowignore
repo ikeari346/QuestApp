@@ -1,0 +1,17 @@
+# Preserve hand-written feature modules during FlutterFlow re-exports.
+lib/features/**
+
+# Preserve shared core utilities.
+lib/core/**
+
+# Preserve project documentation and tooling config.
+README.md
+.flutterflowignore
+analysis_options.yaml
+
+# Preserve custom code authored outside FlutterFlow.
+lib/custom_code/**
+
+# Preserve app shell and theme wiring.
+lib/app/**
+lib/main.dart
